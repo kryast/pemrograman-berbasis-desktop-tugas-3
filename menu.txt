@@ -1,0 +1,9 @@
+MAKANAN|Nasi Goreng|15000|Makanan|Goreng
+MAKANAN|Mie Ayam|12000|Makanan|Kuah
+MAKANAN|Ayam Bakar|20000|Makanan|Bakar
+MAKANAN|Bakso|18000|Makanan|Kuah
+MINUMAN|Es Teh|5000|Minuman|Dingin
+MINUMAN|Es Jeruk|7000|Minuman|Dingin
+MINUMAN|Es Susu|8000|Minuman|Dingin
+MINUMAN|Jus Alpukat|12000|Minuman|Dingin
+MAKANAN|Nasi Ayam|15000|Makanan|Nasi
